@@ -31,7 +31,7 @@ serde_yaml = "0.9"
 sha2 = "0.11.0"
 thiserror = "2"
 tokio = { version = "1", features = ["macros", "rt-multi-thread", "sync", "time"] }
-ulid = { version = "1", features = ["serde"] }
+ulid = { version = "2", features = ["serde"] }
 url = "2.5"
 
 [workspace.lints.rust]
